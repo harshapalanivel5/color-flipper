@@ -1,0 +1,17 @@
+
+.color{
+    display: grid;
+    padding: 20px;
+}
+button{
+    width: 200px;
+    height: 50px;
+    padding: 15px;
+    font-size: 25px;
+    border-radius: 15px;
+    box-shadow: 1px 3px 3px  grey;
+}
+.colorid{
+    padding-bottom: 20px;
+}
+
